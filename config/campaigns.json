@@ -1,0 +1,21 @@
+{
+  "campaigns": [
+    {
+      "id": "invo-creator-program",
+      "name": "Invo Creator Program",
+      "brand": "Invo",
+      "active": true,
+      "startDate": "2026-12-01",
+      "endDate": null,
+      "milestones": [10000, 50000, 100000],
+      "match": {
+        "keywords": ["invo"],
+        "hashtags": ["invo", "invopartner"]
+      },
+      "creators": [
+        { "name": "Chanyoung Woo", "youtube": "@chanyoungwoo", "tiktok": "chanyoungwoo" },
+        { "name": "Samir Atta", "instagram": "samiratta" }
+      ]
+    }
+  ]
+}
